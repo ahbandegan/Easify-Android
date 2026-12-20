@@ -637,5 +637,12 @@ sensorEvent?.toThreeAxisData()?.let { axis ->
 ## 🤝 Contribution
 Contributions are welcome! If you have ideas for new modules or improvements, feel free to open an issue or pull request.
 
+## 💖 Support
+If you find this project helpful, this is another way to say thanks.
+
+<a href="https://nowpayments.io/donation/ahbandegan" target="_blank" rel="noreferrer noopener">
+  <img src="https://nowpayments.io/images/embeds/donation-button-black.svg" alt="Crypto donation button by NOWPayments">
+</a>
+
 ## ⚖️ License
 Licensed under the [GNU General Public License v3.0 (GPL-3.0)](./LICENSE).
